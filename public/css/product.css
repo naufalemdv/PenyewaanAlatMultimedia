@@ -1,0 +1,353 @@
+/* ===== GLOBAL STYLES ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #E5EDF1;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 100px;
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 32px;
+    border-bottom: 2px solid #0a3d62;
+    box-shadow: 0px 7px #000000;
+}
+
+nav .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0a3d62;
+}
+
+nav .menu a {
+    margin-left: 24px;
+    color: #0a3d62;
+    text-decoration: none;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: border 0.3s ease;
+}
+
+nav .menu a:hover,
+nav .menu a.active {
+    border-color: #0a3d62;
+}
+
+
+
+/* ===== TABS ===== */
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 30px 15px;
+}
+
+.tab-link {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #004d72;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.product-card button {
+    background-color: #0a3d62; /* biru tua */
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    font-size: 14px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.tab-link:hover {
+    background-color: #00638f;
+    transform: translateY(-2px);
+}
+
+.tab-link.active {
+    background-color: #ff6600;
+    color: #fff;
+}
+
+.hidden {
+    display: none;
+}
+
+/* ===== PRODUCT CARD ===== */
+.product-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #fff;
+    text-align: center;
+    transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    transform: scale(1.02);
+}
+
+.product-card img {
+    max-width: 100%;
+    height: auto;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.product-card img:hover {
+    transform: scale(1.05);
+}
+
+.product-title {
+    background-color: #0a3d62;
+    color: white;
+    padding: 10px 0;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    font-size: 16px;
+}
+
+/* ===== BANNER ===== */
+.relative img {
+    border-radius: 10px;
+    object-fit: cover;
+    height: 650px;
+    width: 100%;
+}
+
+.banner-text-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    z-index: 10;
+}
+
+.banner-text-overlay h1 {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.banner-text-overlay span {
+    color: #f35c1b;
+}
+
+.banner-text-overlay p {
+    max-width: 600px;
+    margin: 0 auto 1rem;
+}
+
+.banner-text-overlay a {
+    display: inline-block;
+    background-color: #f35c1b;
+    padding: 10px 20px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.banner-text-overlay a:hover {
+    background-color: #d94e10;
+}
+
+.gambarproduct {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 20px;
+}
+
+.product-card {
+    width: 180px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.03);
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    padding: 15px;
+}
+
+.product-title {
+    background-color: #003f63; /* Sesuaikan warna dari desainmu */
+    color: white;
+    padding: 10px 0;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        nav.navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            background-color: white;
+            border-bottom: 1px solid #ddd;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            padding: 16px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav.navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #0a3d62;
+        }
+
+        nav.navbar ul.menu {
+            list-style: none;
+            display: flex;
+            gap: 32px;
+        }
+
+        nav.navbar ul.menu li a {
+            text-decoration: none;
+            color: #0a3d62;
+            font-weight: 500;
+            font-size: 16px;
+            position: relative;
+            transition: color 0.3s;
+        }
+
+        nav.navbar ul.menu li a:hover {
+            color: #022c50;
+        }
+
+        nav.navbar ul.menu li a::after {
+            content: "";
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #0a3d62;
+            transition: width 0.3s ease;
+        }
+
+        nav.navbar ul.menu li a:hover::after {
+            width: 100%;
+        }
+
+        .tabs {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .tab-link {
+            padding: 10px 20px;
+            background-color: #f1f1f1;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+
+        .tab-link.active {
+            background-color: #0a3d62;
+            color: white;
+        }
+
+        /* Revisi ukuran dan layout konten tab */
+.tab-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    padding: 24px 0;
+}
+
+/* Kartu produk */
+.product-card {
+    width: 300px; /* kamu bisa sesuaikan ini */
+    padding: 16px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Gambar produk */
+.product-card img {
+    width: 100%;
+    height: auto; /* biar tidak terpotong */
+    object-fit: contain; /* gambar proporsional */
+    margin-bottom: 12px;
+}
+
+/* Judul produk */
+.product-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #0a3d62;
+}
+
+
+.hidden {
+display: none;
+}
+
+/* ANIMASI POP-UP SCROLL */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1.5s ease, transform 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
